@@ -1,0 +1,348 @@
+.form {
+  width: 100%;
+  margin: 0 auto;
+  padding: 4rem;
+  border-radius: 8px;
+  position: relative;
+}
+
+.back {
+  background: rgb(199, 199, 199);
+  height: 4rem;
+  width: 10rem;
+  text-align: center;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  margin-bottom: 3rem;
+  cursor: pointer;
+  transition: all 0.4s;
+  background: rgb(0, 0, 0);
+  color: white;
+}
+.back:hover {
+  background: rgb(87, 87, 87);
+  color: white;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.inputGroup label {
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 1.5em;
+}
+
+.select option {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+}
+
+.inputGroup input,
+.inputGroup textarea,
+.inputGroup select {
+  padding: 0.75rem;
+  border-radius: 3px;
+  border: 1px solid #cdcfce;
+  background: #e9f2ec;
+  width: 100%;
+}
+
+.inputGroup input::placeholder {
+  font-size: 1.4rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.inputGroup textarea::placeholder {
+  font-size: 1.4rem;
+  font-family: inherit;
+}
+.inputGroup input::placeholder,
+.inputGroup textarea::placeholder {
+  color: #888;
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus {
+  outline: none;
+  border-color: #36b37e;
+}
+
+.inputGroup input,
+.inputGroup select {
+  height: 5rem;
+  font-family: inherit !important;
+}
+.inputField::placeholder {
+  color: #888;
+  font-size: 1.2rem !important;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 1rem;
+  background: #48d388;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  height: 5rem;
+  font-family: inherit;
+  font-weight: 600;
+  transition: all 0.5s;
+}
+
+.submitButton:hover {
+  background: #289d6d;
+}
+
+.error {
+  color: red;
+  font-size: 1.3rem;
+  margin-top: 0.25rem;
+}
+
+@media screen and (max-width: 1024px) {
+  .form {
+    padding: 2.5rem;
+    border-radius: 8px;
+  }
+
+  .row {
+    gap: 0.6rem;
+  }
+
+  .inputGroup {
+    margin-bottom: 1.5rem;
+  }
+
+  .inputGroup label {
+    font-size: 1.3em;
+  }
+
+  .inputGroup input,
+  .inputGroup textarea {
+    padding: 0.75rem;
+    border-radius: 4px;
+  }
+
+  .inputGroup input::placeholder {
+    font-size: 1.4rem;
+    font-family: inherit;
+  }
+
+  .inputGroup textarea::placeholder {
+    font-size: 1.4rem;
+    font-family: inherit;
+  }
+  .inputGroup input::placeholder,
+  .inputGroup textarea::placeholder {
+    color: #888;
+  }
+
+  .inputGroup input {
+    height: 4rem;
+  }
+
+  .submitButton {
+    border-radius: 4px;
+    font-size: 1.3rem;
+    height: 4rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .form {
+    padding: 1.2rem;
+    border-radius: 8px;
+  }
+
+  .row {
+    gap: 0.6rem;
+  }
+
+  .inputGroup {
+    margin-bottom: 1.5rem;
+  }
+
+  .inputGroup label {
+    font-size: 1.3em;
+  }
+
+  .inputGroup input,
+  .inputGroup textarea {
+    padding: 0.75rem;
+    border-radius: 4px;
+  }
+
+  .inputGroup input::placeholder {
+    font-size: 1.4rem;
+    font-family: inherit;
+  }
+
+  .inputGroup textarea::placeholder {
+    font-size: 1.4rem;
+    font-family: inherit;
+  }
+  .inputGroup input::placeholder,
+  .inputGroup textarea::placeholder {
+    color: #888;
+  }
+
+  .inputGroup input {
+    height: 5rem;
+  }
+
+  .submitButton {
+    border-radius: 4px;
+    font-size: 1.3rem;
+    height: 5rem;
+  }
+}
+
+/* SELECT COUNTRY */
+.selectCountry {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 5rem 7%;
+}
+
+.selectCountry h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.selectCountry p {
+  font-size: 1.7rem;
+  margin-bottom: 2rem;
+}
+
+.countries {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.country {
+  height: 20rem;
+  width: 50%;
+  text-align: center;
+  border-radius: 0.7rem;
+  overflow: hidden;
+  cursor: pointer;
+  border: 4px solid rgb(218, 224, 228);
+  transition: all 0.3s;
+}
+.country:hover {
+  border: 4px solid rgb(69, 197, 144);
+}
+
+.countryImage {
+  height: 15rem;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.countryImage img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.country p {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+@media screen and (max-width: 600px) {
+  .selectCountry {
+    padding: 5rem 4%;
+  }
+
+  .selectCountry h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+  .selectCountry p {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .countries {
+    gap: 1rem;
+  }
+
+  .country {
+    height: 15rem;
+  }
+
+  .countryImage {
+    height: 10rem;
+  }
+
+  .country p {
+    font-size: 1.5rem;
+  }
+}
+
+/* SPINNER */
+
+.spinner {
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top: 3px solid #fff;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* POP UP */
+
+.popup {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  background: #95ffc3;
+  height: 7rem;
+  width: 100%;
+  color: black;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+}
+
+.popup p {
+  margin: 0;
+}

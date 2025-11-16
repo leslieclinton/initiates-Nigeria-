@@ -1,0 +1,135 @@
+.ewaste {
+  padding: 8rem 6%;
+  background: #eef1f4;
+  display: flex;
+  align-items: center;
+  gap: 10%;
+}
+
+.ewasteContent {
+  width: 50%;
+}
+.ewasteContent h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+  line-height: 125%;
+}
+.ewasteContent h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  margin-top: 1.5rem;
+  line-height: 125%;
+}
+
+.ewasteContent p {
+  font-size: 1.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.ewasteContent ul {
+  margin-top: 1.5rem;
+}
+
+.ewasteContent ul li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ewasteImage {
+  width: 50%;
+  position: relative;
+  height: 50rem;
+  overflow: hidden;
+  background: black;
+}
+.ewasteImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 1128px) {
+  .ewaste {
+    padding: 8rem 4%;
+    gap: 5rem;
+  }
+
+  .ewasteContent {
+    width: 50%;
+  }
+  .ewasteContent h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .ewasteContent p {
+    font-size: 1.3rem;
+  }
+
+  .ewasteContent ul li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .ewasteImage {
+    width: 50%;
+    position: relative;
+    height: 50rem;
+    overflow: hidden;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .ewaste {
+    padding: 8rem 6%;
+    gap: 5rem;
+    flex-direction: column;
+  }
+
+  .ewasteContent {
+    width: 100%;
+  }
+  .ewasteContent h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .ewasteContent p {
+    font-size: 1.3rem;
+  }
+
+  .ewasteContent ul li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .ewasteImage {
+    width: 100%;
+    height: 25rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .ewaste {
+    padding: 5rem 6%;
+    gap: 3rem;
+  }
+  .ewasteContent h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .ewasteContent p {
+    font-size: 1.3rem;
+  }
+
+  .ewasteContent ul li {
+    gap: 0.5rem;
+  }
+}

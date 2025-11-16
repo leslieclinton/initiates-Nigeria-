@@ -1,0 +1,290 @@
+.cards {
+  padding: 5rem 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+.card {
+  display: flex;
+  padding: 6.5rem;
+  background: #f3f3f3;
+  gap: 5rem;
+  align-items: center;
+}
+.cardImage {
+  height: 45rem;
+  width: 40%;
+  overflow: hidden;
+  position: relative;
+}
+
+.cardImage img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.content {
+  width: 60%;
+}
+
+.title {
+  margin-bottom: 2rem;
+}
+
+.title h3 {
+  font-size: 2.4rem;
+}
+
+.title span {
+  font-size: 1.8rem;
+  color: #727272;
+}
+
+.desc {
+  font-size: 1.4rem;
+  line-height: 140%;
+}
+.desc:not(:last-child) {
+  margin-bottom: 1.5rem;
+}
+
+@media screen and (max-width: 1236px) {
+  .cards {
+    padding: 5rem 4%;
+    gap: 3rem;
+  }
+  .card {
+    padding: 4rem;
+    gap: 3rem;
+  }
+  .cardImage {
+    height: 45rem;
+    width: 40%;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .cardImage img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .content {
+    width: 60%;
+  }
+
+  .title {
+    margin-bottom: 2rem;
+  }
+
+  .title h3 {
+    font-size: 2.4rem;
+  }
+
+  .title span {
+    font-size: 1.8rem;
+    color: #727272;
+  }
+
+  .desc {
+    font-size: 1.4rem;
+    line-height: 140%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .cards {
+    padding: 5rem 4%;
+    gap: 3rem;
+  }
+  .card {
+    padding: 4rem;
+    gap: 3rem;
+    align-items: flex-start;
+  }
+  .cardImage {
+    height: 25rem;
+    width: 30%;
+  }
+
+  .content {
+    width: 70%;
+  }
+
+  .title {
+    margin-bottom: 1.5rem;
+  }
+
+  .title h3 {
+    font-size: 2rem;
+  }
+
+  .title span {
+    font-size: 1.5rem;
+    color: #727272;
+  }
+
+  .desc {
+    font-size: 1.3rem;
+    line-height: 140%;
+  }
+}
+
+@media screen and (max-width: 840px) {
+  .cards {
+    padding: 5rem 4%;
+    gap: 3rem;
+  }
+  .card {
+    padding: 3rem;
+    gap: 3rem;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .cardImage {
+    height: 25rem;
+    width: 40%;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: 1.5rem;
+  }
+
+  .title h3 {
+    font-size: 2rem;
+  }
+
+  .title span {
+    font-size: 1.5rem;
+    color: #727272;
+  }
+
+  .desc {
+    font-size: 1.3rem;
+    line-height: 140%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .cards {
+    padding: 2.5rem 4%;
+    gap: 3rem;
+  }
+  .card {
+    padding: 3rem;
+    gap: 3rem;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .cardImage {
+    height: 20rem;
+    width: 45%;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: 1.5rem;
+  }
+
+  .title h3 {
+    font-size: 2rem;
+  }
+
+  .title span {
+    font-size: 1.5rem;
+    color: #727272;
+  }
+
+  .desc {
+    font-size: 1.3rem;
+    line-height: 140%;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .cards {
+    padding: 2.5rem 4%;
+    gap: 3rem;
+  }
+  .card {
+    padding: 1.5rem;
+    gap: 3rem;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .cardImage {
+    height: 35rem;
+    width: 100%;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: 1.5rem;
+  }
+
+  .title h3 {
+    font-size: 1.8rem;
+  }
+
+  .title span {
+    font-size: 1.4rem;
+    color: #727272;
+  }
+
+  .desc {
+    font-size: 1.3rem;
+    line-height: 140%;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .cards {
+    padding: 2.5rem 4%;
+    gap: 3rem;
+  }
+  .card {
+    padding: 1.5rem;
+    gap: 3rem;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .cardImage {
+    height: 30rem;
+    width: 100%;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: 1.5rem;
+  }
+
+  .title h3 {
+    font-size: 1.8rem;
+  }
+
+  .title span {
+    font-size: 1.4rem;
+    color: #727272;
+  }
+
+  .desc {
+    font-size: 1.3rem;
+    line-height: 140%;
+  }
+}

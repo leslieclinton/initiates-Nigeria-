@@ -1,0 +1,84 @@
+.jobCtn {
+  padding: 12rem 10%;
+}
+
+.jobContent {
+  padding: 2rem;
+  background: rgb(228, 245, 228);
+}
+
+.jobContent h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.jobContent h2 {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.jobContent ul {
+  margin-bottom: 2rem;
+}
+
+.jobContent li {
+  font-size: 1.5rem;
+}
+
+@media screen and (max-width: 800px) {
+  .jobCtn {
+    padding: 10rem 6%;
+  }
+
+  .jobContent {
+    padding: 2rem;
+  }
+
+  .jobContent h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .jobContent h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .jobContent ul {
+    margin-bottom: 2rem;
+  }
+
+  .jobContent li {
+    font-size: 1.4rem;
+  }
+}
+@media screen and (max-width: 400px) {
+  .jobCtn {
+    padding: 6rem 4%;
+  }
+
+  .jobContent {
+    padding: 1.5rem;
+  }
+
+  .jobContent h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    line-height: 130%;
+  }
+
+  .jobContent h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .jobContent ul {
+    margin-bottom: 1.6rem;
+  }
+
+  .jobContent li {
+    font-size: 1.3rem;
+  }
+}

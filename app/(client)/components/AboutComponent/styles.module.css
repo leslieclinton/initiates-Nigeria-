@@ -1,0 +1,359 @@
+.main {
+  padding: 5rem 4%;
+}
+
+.intro {
+  background: #edf5f0;
+  padding: 5rem 4%;
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+
+.introContent {
+  width: 50%;
+}
+
+.introContent h2 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.introContent p {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.introImage {
+  height: 40rem;
+  width: 50%;
+  overflow: hidden;
+  position: relative;
+}
+
+.introImage img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+@media screen and (max-width: 940px) {
+  .main {
+    padding: 3rem 4%;
+  }
+
+  .intro {
+    padding: 3rem 4%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .introContent {
+    width: 100%;
+  }
+
+  .introContent h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+  }
+
+  .introContent p {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .introImage {
+    height: 40rem;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .main {
+    padding: 2rem 4%;
+  }
+
+  .intro {
+    padding: 3rem 4%;
+    gap: 2rem;
+  }
+
+  .introContent h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .introContent p {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .introImage {
+    height: 30rem;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .main {
+    padding: 2rem 4%;
+  }
+
+  .intro {
+    padding: 3rem 4%;
+    gap: 2rem;
+  }
+
+  .introContent h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .introContent p {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+
+  .introImage {
+    height: 25rem;
+    width: 100%;
+  }
+}
+
+/* VISION AND MISSION */
+
+.vm {
+  padding: 2rem 0;
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+}
+
+.vision {
+  height: 34rem;
+  background: #a8c6ea;
+  padding: 5rem;
+  width: 40%;
+}
+.vision h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+.vision p {
+  font-size: 2.4rem;
+}
+.mission {
+  background: #6be6a3;
+  padding: 5rem;
+  width: 60%;
+}
+.mission h2 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.mission p {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.mission li {
+  font-size: 1.5rem;
+  list-style: disc;
+}
+
+@media screen and (max-width: 1024px) {
+  .vm {
+    padding: 2rem 0;
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .vision {
+    height: 30rem;
+    padding: 3rem;
+    width: 40%;
+  }
+  .vision h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  .vision p {
+    font-size: 1.8rem;
+  }
+  .mission {
+    background: #6be6a3;
+    padding: 3rem;
+    width: 60%;
+  }
+  .mission h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .mission p {
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .mission li {
+    font-size: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .vm {
+    padding: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .vision {
+    height: auto;
+    padding: 3rem;
+    width: 100%;
+  }
+  .vision h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  .vision p {
+    font-size: 1.8rem;
+  }
+  .mission {
+    padding: 3rem;
+    width: 100%;
+  }
+  .mission h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .mission p {
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .mission li {
+    font-size: 1.4rem;
+  }
+}
+
+/* VALUES */
+.values {
+  width: 100%;
+  padding: 5rem 6%;
+  background: rgb(216, 244, 255);
+  margin-bottom: 2rem;
+}
+.values h2 {
+  font-size: 3rem;
+  margin-bottom: 4rem;
+}
+
+.valueCards {
+  display: flex;
+  gap: 2rem;
+}
+
+.valueCard {
+  padding: 3rem;
+  background: white;
+  flex: 1;
+}
+.valueCard h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.valueCard li {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.image {
+  height: 25rem;
+  width: 25rem;
+  background: white;
+  overflow: hidden;
+  position: relative;
+}
+.image video {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    width: 100%;
+    height: 85vh;
+  }
+
+  .image {
+    height: 25rem;
+    width: 25rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .values {
+    padding: 4rem 5%;
+    margin-bottom: 2rem;
+  }
+  .values h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .valueCards {
+    gap: 1rem;
+  }
+
+  .valueCard {
+    padding: 2rem;
+  }
+  .valueCard h3 {
+    font-size: 1.7rem;
+    margin-bottom: 0.6rem;
+  }
+  .valueCard li {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media screen and (max-width: 680px) {
+  .values {
+    padding: 2rem 4%;
+    margin-bottom: 2rem;
+  }
+  .values h2 {
+    font-size: 1.7rem;
+    margin-bottom: 2rem;
+  }
+
+  .valueCards {
+    gap: 1rem;
+    flex-direction: column;
+  }
+
+  .valueCard {
+    padding: 1.5rem 3rem;
+  }
+  .valueCard h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+  }
+  .valueCard li {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+  }
+}

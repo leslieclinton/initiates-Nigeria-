@@ -1,0 +1,25 @@
+.heading {
+  width: 100%;
+  padding: 5rem 5% 0rem 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heading h2 {
+  font-size: 3rem;
+}
+
+@media screen and (max-width: 1000px) {
+  .heading {
+    width: 100%;
+    padding: 5rem 5% 0rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .heading h2 {
+    font-size: 2rem;
+  }
+}

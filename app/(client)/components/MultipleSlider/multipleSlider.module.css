@@ -1,0 +1,30 @@
+/* components/imageCarousel.module.css */
+.carouselContainer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  height: auto;
+}
+
+.imageWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Optional: Style dots and arrows */
+.slick-dots li button:before {
+  color: #000; /* Change dot color */
+}
+
+.slick-prev,
+.slick-next {
+  font-size: 24px;
+  color: #000; /* Change arrow color */
+}

@@ -1,0 +1,336 @@
+.directors {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  padding: 5rem 5%;
+}
+
+.director {
+  background: rgb(237, 239, 241);
+  cursor: pointer;
+}
+
+.image {
+  height: 35rem;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 2rem;
+}
+.content h3 {
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+.content p {
+  font-size: 1.6rem;
+}
+
+.content svg {
+  height: 2rem;
+  width: 2rem;
+}
+
+@media screen and (max-width: 1080px) {
+  .directors {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 5rem 5%;
+  }
+
+  .image {
+    height: 20rem;
+  }
+
+  .content {
+    padding: 1.4rem;
+  }
+  .content h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  .content p {
+    font-size: 1.4rem;
+  }
+
+  .content svg {
+    height: 1.5rem;
+    width: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .directors {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 5rem 5%;
+  }
+
+  .image {
+    height: 17rem;
+  }
+
+  .content {
+    padding: 1rem;
+  }
+  .content h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  .content p {
+    font-size: 1.3rem;
+  }
+
+  .content svg {
+    height: 1.5rem;
+    width: 1.5rem;
+  }
+}
+
+.overlay {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  height: 100vh;
+  width: 100%;
+  background: #00000080;
+  padding: 5rem;
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info {
+  height: 80vh;
+  width: 95%;
+  background: white;
+  overflow: hidden;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 5rem;
+  padding: 5rem;
+  position: relative;
+}
+
+.infoImage {
+  width: 35%;
+  height: 40rem;
+  position: relative;
+  overflow: hidden;
+}
+.infoImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.infoContent {
+  width: 65%;
+  height: auto;
+  overflow-y: scroll;
+  height: 100%;
+}
+
+.infoContent h3 {
+  font-size: 2.5rem;
+}
+.infoContent span {
+  font-size: 1.8rem;
+  color: rgb(130, 132, 140);
+}
+.infoContent p {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+}
+
+.info svg {
+  height: 4.5rem;
+  width: 4.5rem;
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  cursor: pointer;
+}
+.info svg path {
+  fill: grey;
+}
+.info svg {
+  height: 4.5rem;
+  width: 4.5rem;
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 1000px) {
+  .overlay {
+    padding: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .info {
+    height: 80vh;
+    width: 100%;
+  }
+
+  .info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5rem;
+    padding: 5rem;
+    position: relative;
+    flex-direction: column;
+  }
+
+  .infoImage {
+    width: 35%;
+    height: 50rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .infoContent {
+    width: 100%;
+  }
+
+  .infoContent h3 {
+    font-size: 2.5rem;
+  }
+  .infoContent span {
+    font-size: 1.8rem;
+  }
+  .infoContent p {
+    font-size: 1.4rem;
+    margin-top: 2rem;
+  }
+
+  .info svg {
+    height: 4.5rem;
+    width: 4.5rem;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    cursor: pointer;
+  }
+  .info svg path {
+    fill: grey;
+  }
+  .info svg {
+    height: 4.5rem;
+    width: 4.5rem;
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .overlay {
+    padding: 3rem;
+  }
+
+  .info {
+    height: 80vh;
+  }
+
+  .info {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 3rem;
+    padding: 5rem;
+    position: relative;
+    flex-direction: column;
+  }
+
+  .infoImage {
+    width: 45%;
+    height: 50rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .infoContent h3 {
+    font-size: 2rem;
+  }
+  .infoContent span {
+    font-size: 1.6rem;
+  }
+  .infoContent p {
+    font-size: 1.4rem;
+    margin-top: 2rem;
+  }
+
+  .info svg {
+    height: 4.5rem;
+    width: 4.5rem;
+    top: 2rem;
+    right: 2rem;
+  }
+}
+@media screen and (max-width: 600px) {
+  .overlay {
+    padding: 1.5rem;
+  }
+
+  .info {
+    height: 75vh;
+  }
+
+  .info {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 3rem;
+    padding: 2rem;
+    position: relative;
+    flex-direction: column;
+  }
+
+  .infoImage {
+    width: 55%;
+    height: 35rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .infoContent h3 {
+    font-size: 1.7rem;
+  }
+  .infoContent span {
+    font-size: 1.5rem;
+  }
+  .infoContent p {
+    font-size: 1.3rem;
+    margin-top: 1.5rem;
+  }
+
+  .info svg {
+    height: 4rem;
+    width: 4rem;
+    top: 2rem;
+    right: 2rem;
+  }
+}

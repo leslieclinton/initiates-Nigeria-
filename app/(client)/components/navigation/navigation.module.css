@@ -1,0 +1,235 @@
+.navigation {
+  height: 6.5rem;
+  width: 100%;
+  background: var(--darkBlue1000);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999999;
+  background: var(--green100);
+  background: #d9d9d9;
+  background: #eef1f4;
+}
+
+.logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  /* flex: 1.5; */
+  height: 25px;
+  width: 300px;
+}
+
+.logo img {
+  object-fit: contain;
+  object-position: left;
+}
+
+.links {
+  flex: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.links ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.links ul li {
+  list-style: none;
+}
+.links li a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: white;
+  text-decoration: none;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: all 0.5s;
+  color: var(--darkBlue1000);
+}
+.navDropdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: white;
+  text-decoration: none;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+.links li a:hover {
+  color: var(--green100);
+}
+.navDropdown:hover {
+  color: var(--green100);
+}
+.links li span {
+  /* color: var(--green100); */
+  font-weight: bolder;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--darkBlue1000);
+  font-weight: bold;
+}
+.contactCtn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: white;
+  gap: 2rem;
+  /* flex: 1.5; */
+}
+.countries {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: black;
+}
+.countries a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: rgb(77, 77, 77);
+}
+
+.country {
+  height: 3.2rem;
+  width: 3.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5rem;
+  border: 4px solid var(--darkBlue500);
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.country:hover {
+  border: 4px solid var(--green100);
+}
+
+.mobileNavMenu {
+  display: none;
+}
+
+@media screen and (max-width: 1400px) {
+  .navigation {
+    height: 6.5rem;
+    padding: 0 3%;
+  }
+
+  .logo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    /* flex: 1.5; */
+    height: 25px;
+    width: 200px;
+  }
+}
+@media screen and (max-width: 1236px) {
+  .navigation {
+    height: 7rem;
+    padding: 0 4%;
+  }
+
+  .logo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    /* flex: 1.5; */
+    height: 23px;
+    width: 200px;
+  }
+
+  .links ul {
+    gap: 2rem;
+  }
+
+  .links li a {
+    font-size: 1.2rem;
+  }
+
+  .country {
+    height: 3rem;
+    width: 3rem;
+  }
+}
+
+/* START COLLAPSING */
+
+@media screen and (max-width: 1024px) {
+  .navigation {
+    height: 6rem;
+    padding: 0 6%;
+  }
+
+  .links {
+    display: none;
+  }
+
+  .contactCtn {
+    display: none;
+  }
+
+  .mobileNavMenu {
+    display: flex;
+    color: white;
+    font-size: 1.4rem;
+  }
+
+  .mobileNavMenu span {
+    font-size: 1.4rem;
+    display: block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 5rem;
+    background: var(--darkBlue500);
+    /* background: #3e996855; */
+    cursor: pointer;
+    border: 2px solid white;
+  }
+
+  .logo {
+    width: 150px;
+  }
+}
+@media screen and (max-width: 440px) {
+  .navigation {
+    height: 5rem;
+    padding: 0 5%;
+  }
+  .mobileNavMenu {
+    font-size: 1.3rem;
+  }
+
+  .mobileNavMenu span {
+    font-size: 1.2rem;
+    padding: 0.3rem 1.2rem;
+  }
+
+  .logo {
+    height: 20px;
+    width: 150px;
+  }
+}

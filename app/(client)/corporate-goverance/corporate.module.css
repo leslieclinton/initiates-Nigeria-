@@ -1,0 +1,413 @@
+.intro {
+  padding: 5rem 6%;
+  background: rgb(232, 248, 232);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.intro h3 {
+  font-size: 2rem;
+  line-height: 130%;
+  margin-bottom: 1rem;
+  width: 50%;
+  font-weight: 600;
+}
+.intro p {
+  font-size: 1.5rem;
+  line-height: 130%;
+  margin-bottom: 1rem;
+  width: 50%;
+}
+@media screen and (max-width: 1280px) {
+  .intro {
+    padding: 5rem 6%;
+  }
+  .intro h3 {
+    font-size: 2rem;
+    width: 60%;
+  }
+  .intro p {
+    font-size: 1.4rem;
+    width: 60%;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .intro {
+    padding: 5rem 4%;
+  }
+  .intro h3 {
+    font-size: 2rem;
+    width: 70%;
+  }
+  .intro p {
+    font-size: 1.4rem;
+    width: 70%;
+  }
+}
+@media screen and (max-width: 800px) {
+  .intro {
+    padding: 4rem 4%;
+  }
+  .intro h3 {
+    font-size: 2rem;
+    width: 85%;
+  }
+  .intro p {
+    font-size: 1.4rem;
+    width: 85%;
+  }
+}
+@media screen and (max-width: 600px) {
+  .intro {
+    padding: 4rem 6%;
+  }
+  .intro h3 {
+    font-size: 1.6rem;
+    width: 100%;
+  }
+  .intro p {
+    font-size: 1.3rem;
+    width: 100%;
+  }
+}
+
+/* COMMITIEE */
+
+.committee {
+  padding: 5rem 6%;
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+}
+.committeeHeading {
+  width: 30%;
+}
+.committeeHeading h4 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 125%;
+}
+.committeeCards {
+  display: flex;
+  gap: 1.5rem;
+  width: 70%;
+}
+.committeeCard {
+  background: rgb(151, 255, 201);
+  padding: 2rem;
+  flex: 1;
+}
+.committeeCard h5 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 125%;
+  margin-bottom: 1rem;
+}
+.committeeCard p {
+  font-size: 1.4rem;
+  line-height: 125%;
+}
+
+@media screen and (max-width: 1280px) {
+  .committee {
+    padding: 5rem 4%;
+    gap: 4rem;
+  }
+  .committeeHeading {
+    width: 30%;
+  }
+  .committeeHeading h4 {
+    font-size: 1.7rem;
+  }
+  .committeeCards {
+    gap: 1.5rem;
+    width: 70%;
+  }
+  .committeeCard {
+    padding: 1.8rem;
+  }
+  .committeeCard h5 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .committeeCard p {
+    font-size: 1.4rem;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .committee {
+    padding: 5rem 6%;
+    gap: 4rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .committeeHeading {
+    width: 80%;
+  }
+
+  .committeeCards {
+    gap: 1.5rem;
+    width: 100%;
+  }
+  .committeeCard {
+    padding: 1.8rem;
+  }
+  .committeeCard h5 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .committeeCard p {
+    font-size: 1.4rem;
+  }
+}
+@media screen and (max-width: 800px) {
+  .committee {
+    padding: 4rem 4%;
+    gap: 4rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .committeeHeading {
+    width: 100%;
+  }
+
+  .committeeCards {
+    gap: 1rem;
+    width: 100%;
+  }
+  .committeeCard {
+    padding: 1.5rem;
+  }
+  .committeeCard h5 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .committeeCard p {
+    font-size: 1.3rem;
+  }
+}
+@media screen and (max-width: 600px) {
+  .committee {
+    padding: 4rem 6%;
+    gap: 2rem;
+  }
+  .committeeHeading {
+    width: 100%;
+  }
+  .committeeHeading h4 {
+    font-size: 1.5rem;
+  }
+
+  .committeeCards {
+    gap: 1rem;
+    width: 100%;
+    flex-direction: column;
+  }
+  .committeeCard {
+    padding: 1.5rem;
+  }
+  .committeeCard h5 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .committeeCard p {
+    font-size: 1.3rem;
+  }
+}
+
+/* DIRECTORS */
+
+.directors {
+  padding: 6rem 4%;
+  width: 100%;
+  background: #f2f2f2;
+}
+.directors h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin: 0 auto;
+  margin-bottom: 4rem;
+  font-weight: 600;
+}
+
+.directorCards {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+@media screen and (max-width: 1280px) {
+  .directors {
+    padding: 6rem 4%;
+  }
+  .directors h2 {
+    margin-bottom: 4rem;
+  }
+
+  .directorCards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    width: 100%;
+  }
+}
+@media screen and (max-width: 1024px) {
+  .directors {
+    padding: 6rem 4%;
+  }
+  .directors h2 {
+    margin-bottom: 4rem;
+  }
+
+  .directorCards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+}
+@media screen and (max-width: 800px) {
+  .directors {
+    padding: 4rem 4%;
+  }
+  .directors h2 {
+    margin-bottom: 4rem;
+  }
+
+  .directorCards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+}
+@media screen and (max-width: 600px) {
+  .directors {
+    padding: 3rem 4%;
+  }
+  .directors h2 {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+  }
+
+  .directorCards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
+
+/* MANAGEMENT */
+.mgt {
+  padding: 6rem 6%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.mgt h3 {
+  font-size: 2rem;
+  width: 55%;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.mgtCards {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 2rem;
+  width: 80%;
+}
+
+.mgtCard {
+  padding: 2rem;
+  background: rgb(215, 215, 255);
+  text-align: center;
+  flex: 1;
+}
+
+.mgtCard h5 {
+  font-size: 1.6rem;
+}
+
+.mgtCard p {
+  font-size: 1.3rem;
+}
+
+@media screen and (max-width: 1280px) {
+  .mgt {
+    padding: 6rem 5%;
+  }
+  .mgt h3 {
+    font-size: 1.8rem;
+    width: 60%;
+    margin-bottom: 4rem;
+  }
+
+  .mgtCards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    width: 80%;
+  }
+
+  .mgtCard {
+    padding: 2rem;
+  }
+
+  .mgtCard h5 {
+    font-size: 1.6rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .mgt {
+    padding: 6rem 5%;
+  }
+  .mgt h3 {
+    font-size: 1.8rem;
+    width: 60%;
+    margin-bottom: 4rem;
+  }
+
+  .mgtCards {
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .mgtCard {
+    padding: 2rem;
+  }
+
+  .mgtCard h5 {
+    font-size: 1.6rem;
+    line-height: 125%;
+    margin-bottom: 1.5rem;
+  }
+}
+@media screen and (max-width: 600px) {
+  .mgt {
+    padding: 4rem 5%;
+  }
+  .mgt h3 {
+    font-size: 1.6rem;
+    width: 100%;
+    margin-bottom: 3rem;
+  }
+
+  .mgtCards {
+    gap: 1rem;
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .mgtCard {
+    padding: 2rem;
+  }
+
+  .mgtCard h5 {
+    font-size: 1.5rem;
+    line-height: 125%;
+    margin-bottom: 1rem;
+  }
+}

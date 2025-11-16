@@ -1,0 +1,168 @@
+.aboutDdCtn {
+  position: fixed;
+  top: 45px;
+  right: 45%;
+  background: white;
+  height: auto;
+  width: auto;
+  border-radius: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.aboutContent {
+  padding: 2rem;
+  display: flex;
+  gap: 7%;
+  width: 100%;
+}
+
+.aboutContent h3 {
+  font-size: 1.3rem;
+  color: var(--green200);
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+
+.aboutContent ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+  align-items: flex-start;
+}
+.aboutContent li {
+  list-style: none;
+  text-align: left;
+}
+
+.aboutContent a {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: black;
+  transition: all 0.5s;
+  text-align: left;
+  line-height: 125%;
+}
+.aboutContent a:hover {
+  color: var(--green200);
+}
+
+.aboutImage {
+  height: 100%;
+  width: 30%;
+  position: relative;
+  border-radius: 0.8rem;
+  overflow: hidden;
+}
+.aboutImage img {
+  object-fit: cover;
+  border-radius: 0.8rem;
+}
+
+/* SERVICES DROPDOWN */
+.serviceDdCtn {
+  position: fixed;
+  top: 45px;
+  right: 20%;
+  background: white;
+  height: 30rem;
+  width: 80rem;
+  border-radius: 0.8rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1rem;
+  z-index: 9999;
+}
+
+.serviceContent {
+  padding: 2rem;
+}
+
+.serviceContentLink {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.serviceContent h3 {
+  font-size: 1.3rem;
+  color: var(--green200);
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+
+.serviceContent ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex: 1;
+  align-items: flex-start;
+}
+.serviceContent li {
+  list-style: none;
+}
+
+.serviceContent ul li a {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: black;
+  transition: all 0.5s;
+  line-height: 115%;
+}
+.serviceContent a:hover {
+  color: var(--green200);
+}
+
+.serviceImage {
+  height: 100%;
+  width: 35%;
+  position: relative;
+  border-radius: 0.8rem;
+  overflow: hidden;
+}
+.serviceImage img {
+  object-fit: cover;
+  border-radius: 0.8rem;
+}
+
+/* INVESTOR RELATIONS */
+.investorDdCtn {
+  position: fixed;
+  top: 45px;
+  right: 35%;
+  background: white;
+  height: auto;
+  width: auto;
+  border-radius: 0.8rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1rem;
+  z-index: 9999;
+}
+/* RESOURCES RELATIONS */
+.resourceDdCtn {
+  position: fixed;
+  top: 45px;
+  right: 40%;
+  background: white;
+  height: 10rem;
+  width: 30rem;
+  border-radius: 0.8rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 1rem;
+  z-index: 9999;
+}
+
+@media screen and (max-width: 1024px) {
+  .investorDdCtn,
+  .serviceDdCtn,
+  .aboutDdCtn {
+    display: none;
+  }
+}

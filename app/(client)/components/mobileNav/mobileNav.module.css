@@ -1,0 +1,121 @@
+.mobileNavCtn {
+  display: none;
+}
+
+@media screen and (max-width: 1024px) {
+  .mobileNavCtn {
+    background: var(--darkBlue1000);
+    width: 100%;
+    height: 0;
+    display: block;
+    position: fixed;
+    top: 6rem;
+    left: 0;
+    padding: 5rem 7%;
+    z-index: 999;
+  }
+
+  .menuBack {
+    color: rgb(193, 193, 193);
+    font-size: 1.3rem;
+    background: var(--darkBlue500);
+    border-radius: 50px;
+    padding: 3px 10px 3px 5px;
+    display: inline-flex;
+    margin-bottom: 3rem;
+    align-items: center;
+    gap: 2px;
+    border: 1px solid white;
+  }
+
+  .menuBack svg {
+    height: 15px;
+    width: 15px;
+  }
+  .navTitle {
+    color: rgb(100, 173, 128);
+    font-size: 1.4rem;
+    font-weight: 500;
+  }
+  .mobileNavCtn ul li {
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--darkBlue500);
+    padding-bottom: 1rem;
+  }
+
+  .mobileNavCtn ul li a {
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .mobileNavCtn ul li a span {
+    display: flex;
+    align-items: center;
+  }
+
+  .countries {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    margin-top: 5rem;
+    padding-top: 2rem;
+  }
+  .country {
+    display: flex;
+    align-items: center;
+    background: var(--darkBlue500);
+    padding: 7px 13px;
+    gap: 10px;
+    border-radius: 4px;
+  }
+
+  .image {
+    height: 20px;
+    width: 20px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .country span {
+    font-size: 1.4rem;
+    color: rgb(206, 206, 206);
+  }
+
+  .country img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+  }
+  .country svg {
+    color: rgb(206, 206, 206);
+    height: 1.5rem;
+    width: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 440px) {
+  .mobileNavCtn {
+    top: 5rem;
+    left: 0;
+    padding: 5rem 6%;
+  }
+  .mobileNavCtn ul li {
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .mobileNavCtn ul li a {
+    font-size: 1.3rem;
+  }
+
+  .countries {
+    margin-top: 2rem;
+  }
+
+  .country span {
+    font-size: 1.4rem;
+  }
+}

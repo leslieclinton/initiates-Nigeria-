@@ -1,0 +1,145 @@
+.investors {
+  padding: 10rem 6%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.investor {
+  padding: 2rem;
+  background: #e5e5e5;
+  transition: all 0.5s;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.investor h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #07472f;
+}
+.investor:hover {
+  background: var(--green100);
+}
+
+.name {
+  font-size: 1.5rem;
+  margin-top: 0.3rem;
+  font-weight: 500;
+  /* border-bottom: 1px solid grey; */
+}
+
+.address {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+}
+
+.phone {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+}
+
+.email {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 1280px) {
+  .investors {
+    padding: 6rem 4%;
+    gap: 1.5rem;
+  }
+
+  .investor {
+    padding: 1.8rem;
+  }
+  .investor h2 {
+    font-size: 1.5rem;
+  }
+
+  .name {
+    font-size: 1.5rem;
+    margin-top: 0.3rem;
+  }
+
+  .address {
+    font-size: 1.4rem;
+  }
+
+  .phone {
+    font-size: 1.4rem;
+  }
+
+  .email {
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+}
+
+@media screen and (max-width: 1080px) {
+  .investors {
+    padding: 4rem 4%;
+    gap: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .investor {
+    padding: 1.8rem;
+  }
+  .investor h2 {
+    font-size: 1.5rem;
+  }
+
+  .name {
+    font-size: 1.5rem;
+    margin-top: 0.3rem;
+  }
+
+  .address {
+    font-size: 1.4rem;
+  }
+
+  .phone {
+    font-size: 1.4rem;
+  }
+
+  .email {
+    font-size: 1.4rem;
+    font-weight: 600;
+  }
+}
+
+@media screen and (max-width: 580px) {
+  .investors {
+    padding: 2rem 4% 6rem 4%;
+    gap: 1.5rem;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .investor {
+    padding: 1.8rem;
+  }
+  .investor h2 {
+    font-size: 1.4rem;
+  }
+
+  .name {
+    font-size: 1.4rem;
+  }
+
+  .address {
+    font-size: 1.3rem;
+  }
+
+  .phone {
+    font-size: 1.3rem;
+  }
+
+  .email {
+    font-size: 1.3rem;
+    font-weight: 600;
+  }
+}

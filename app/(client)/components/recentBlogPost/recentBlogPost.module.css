@@ -1,0 +1,146 @@
+.recentPost {
+  height: 40rem;
+  width: 50%;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: white;
+  padding: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.blogImage {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  opacity: 0.4;
+}
+.blogImage img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.recentPostTexts {
+  z-index: 99;
+}
+.recentPost span {
+  font-size: 1.4rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+.recentPost h3 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  line-height: 135%;
+  width: 70%;
+}
+.recentPost p {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+}
+
+@media screen and (max-width: 1280px) {
+  .recentPost {
+    height: 35rem;
+    width: 50%;
+    padding: 3rem;
+  }
+  .recentPost span {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .recentPost h3 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    width: 70%;
+  }
+  .recentPost p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+}
+@media screen and (max-width: 1080px) {
+  .recentPost {
+    height: 30rem;
+    width: 50%;
+    padding: 2rem;
+  }
+  .recentPost span {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+  .recentPost h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    width: 80%;
+  }
+  .recentPost p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+}
+@media screen and (max-width: 840px) {
+  .recentPost {
+    height: 30rem;
+    width: 100%;
+    padding: 2rem;
+  }
+  .recentPost span {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+  .recentPost h3 {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    width: 100%;
+  }
+  .recentPost p {
+    font-size: 1.2rem;
+    margin-bottom: 0rem;
+  }
+}
+@media screen and (max-width: 600px) {
+  .recentPost {
+    height: 25rem;
+    width: 100%;
+    padding: 2rem;
+  }
+  .recentPost span {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+  .recentPost h3 {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    width: 100%;
+  }
+  .recentPost p {
+    font-size: 1.2rem;
+    margin-bottom: 0rem;
+  }
+}
+@media screen and (max-width: 400px) {
+  .recentPost {
+    height: 20rem;
+    padding: 2rem;
+  }
+  .recentPost span {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+  }
+  .recentPost h3 {
+    font-size: 1.7rem;
+    margin-bottom: 1.5rem;
+    width: 100%;
+  }
+  .recentPost p {
+    font-size: 1.2rem;
+    margin-bottom: 0rem;
+  }
+}

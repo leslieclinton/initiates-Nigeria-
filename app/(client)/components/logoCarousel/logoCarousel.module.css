@@ -1,0 +1,75 @@
+/* components/LogoCarousel.module.css */
+
+.carouselContainer {
+  padding: 8rem 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5rem;
+}
+
+.carouselTitle {
+  border-right: 1px solid grey;
+  padding: 2rem 4rem;
+}
+.carouselTitle h3 {
+  font-size: 1.7rem;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.carousel {
+  width: 70%;
+}
+
+.logoWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+@media screen and (max-width: 1240px) {
+  /* components/LogoCarousel.module.css */
+
+  .carouselContainer {
+    padding: 8rem 6%;
+    gap: 3rem;
+  }
+
+  .carouselTitle {
+    padding: 2rem 3rem;
+  }
+  .carouselTitle h3 {
+    font-size: 1.6rem;
+  }
+
+  .carousel {
+    width: 70%;
+  }
+}
+
+@media screen and (max-width: 980px) {
+  .carouselContainer {
+    padding: 8rem 6%;
+    gap: 3rem;
+    flex-direction: column;
+  }
+
+  .carouselTitle {
+    padding: 0;
+    border: 0 !important;
+  }
+  .carouselTitle h3 {
+    font-size: 1.6rem;
+  }
+
+  .carousel {
+    width: 100%;
+  }
+}

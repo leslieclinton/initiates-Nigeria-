@@ -1,0 +1,162 @@
+.cards {
+  padding: 5rem 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 3rem;
+  background: #f3f3f3;
+  gap: 2rem;
+}
+.cardImage {
+  height: 20rem;
+  width: 20rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.cardImage img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.content {
+  width: 100%;
+}
+
+.title {
+  margin-bottom: 2rem;
+}
+
+.title h3 {
+  font-size: 2rem;
+}
+
+.title span {
+  font-size: 1.8rem;
+  color: #727272;
+}
+
+.desc {
+  font-size: 1.4rem;
+  line-height: 140%;
+}
+.desc:not(:last-child) {
+  margin-bottom: 1.5rem;
+}
+
+@media screen and (max-width: 1280px) {
+  .cards {
+    padding: 5rem 5%;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .card {
+    padding: 2.5rem;
+    gap: 2rem;
+  }
+  .cardImage {
+    height: 20rem;
+    width: 20rem;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: 2rem;
+  }
+
+  .title h3 {
+    font-size: 1.7rem;
+  }
+
+  .title span {
+    font-size: 1.5rem;
+  }
+
+  .desc {
+    font-size: 1.4rem;
+    line-height: 140%;
+  }
+}
+
+@media screen and (max-width: 1080px) {
+  .cards {
+    padding: 5rem 5%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card {
+    padding: 2.5rem;
+    gap: 2rem;
+  }
+  .cardImage {
+    height: 20rem;
+    width: 20rem;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: 2rem;
+  }
+
+  .title h3 {
+    font-size: 1.7rem;
+  }
+
+  .title span {
+    font-size: 1.5rem;
+  }
+
+  .desc {
+    font-size: 1.4rem;
+    line-height: 140%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .cards {
+    padding: 1rem 2.5%;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .card {
+    padding: 1.8rem;
+    gap: 2rem;
+  }
+  .cardImage {
+    height: 20rem;
+    width: 20rem;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .title {
+    margin-bottom: 2rem;
+  }
+
+  .title h3 {
+    font-size: 1.6rem;
+  }
+
+  .title span {
+    font-size: 1.4rem;
+  }
+
+  .desc {
+    font-size: 1.3rem;
+    line-height: 140%;
+  }
+}

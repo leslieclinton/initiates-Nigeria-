@@ -1,0 +1,35 @@
+
+.container {
+    width: 100%;
+    height: 100vh;
+    /* background: grey; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .image {
+    height: 50rem;
+    width: 50rem;
+    background: white;
+    overflow: hidden;
+    position: relative;
+  }
+  .image video {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+  
+  @media screen and (max-width: 600px) {
+    .container {
+      width: 100%;
+      height: 85vh;
+    }
+  
+    .image {
+      height: 40rem;
+      width: 40rem;
+    }
+  }
+  

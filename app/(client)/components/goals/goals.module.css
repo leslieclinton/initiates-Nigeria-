@@ -1,0 +1,153 @@
+/* GOALS */
+.goalsContainer {
+  height: 59rem;
+  width: 100%;
+  background: var(--darkBlue1000);
+  display: flex;
+  align-items: center;
+}
+.goalsImage {
+  width: 50%;
+  height: 100%;
+  background: url("/images/Goals-BG.jpg") no-repeat;
+  background-position: bottom right;
+  background-size: cover;
+}
+
+.goalsContent {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 8%;
+}
+.goalsContent h2 {
+  color: white;
+  font-size: 3.6rem;
+  margin-bottom: 3rem;
+}
+.goal {
+  display: flex;
+  /* align-items: center; */
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+.goalNumber span {
+  display: flex;
+  height: 4rem;
+  width: 4rem;
+  color: var(--darkBlue1000);
+  font-weight: 700;
+  font-size: 1.8rem;
+  border-radius: 50%;
+  background: var(--green100);
+  align-items: center;
+  justify-content: center;
+}
+
+.goalsList p {
+  font-size: 1.5rem;
+  color: white;
+}
+
+@media screen and (max-width: 1024px) {
+  .goalsContainer {
+    height: 50rem;
+  }
+  .goalsImage {
+    width: 50%;
+    height: 100%;
+  }
+
+  .goalsContent {
+    width: 50%;
+    padding: 0 5%;
+  }
+  .goalsContent h2 {
+    font-size: 2.8rem;
+    margin-bottom: 2.5rem;
+  }
+  .goal {
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .goalNumber span {
+    height: 3rem;
+    width: 3rem;
+    font-weight: 700;
+    font-size: 1.6rem;
+  }
+
+  .goalsList p {
+    font-size: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 740px) {
+  .goalsContainer {
+    height: auto;
+    flex-direction: column;
+    padding: 3rem;
+  }
+  .goalsImage {
+    width: 100%;
+    height: 30rem;
+    background-position: center;
+  }
+
+  .goalsContent {
+    width: 100%;
+    padding: 0 5%;
+    margin-top: 3rem;
+  }
+  .goalsContent h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+  }
+  .goal {
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .goalNumber span {
+    height: 3rem;
+    width: 3rem;
+    font-weight: 700;
+    font-size: 1.6rem;
+  }
+
+  .goalsList p {
+    font-size: 1.4rem;
+  }
+}
+@media screen and (max-width: 440px) {
+  .goalsContainer {
+    padding: 2rem;
+  }
+  .goalsImage {
+    height: 20rem;
+  }
+
+  .goalsContent {
+    padding: 0 2%;
+    margin-top: 3rem;
+  }
+  .goalsContent h2 {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+  }
+  .goal {
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .goalNumber span {
+    height: 3rem;
+    width: 3rem;
+    font-weight: 700;
+    font-size: 1.4rem;
+  }
+
+  .goalsList p {
+    font-size: 1.3rem;
+  }
+}

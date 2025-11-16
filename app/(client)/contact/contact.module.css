@@ -1,0 +1,274 @@
+.contactCtn {
+  padding: 7rem 4%;
+  display: flex;
+  gap: 2rem;
+  background: #edf0f5;
+}
+
+.contentsCtn {
+  width: 55%;
+  background: #dee4ff;
+  padding: 4rem;
+}
+
+.contents {
+  display: flex;
+  gap: 5rem;
+  margin-bottom: 8rem;
+}
+.contents div {
+  flex: 1;
+}
+
+.contents h3 {
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.contents p {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.contents h4 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.contents span {
+  font-size: 1.4rem;
+  display: block;
+}
+
+.contents span a {
+  font-size: 1.6rem;
+  color: black;
+  text-decoration: underline;
+}
+
+.contentSocial {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+}
+
+.contentSocial a {
+  background: #353c58;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5rem;
+  height: 4rem;
+  width: 4rem;
+}
+.contentSocial a li {
+  list-style: none;
+}
+.footerSocial img {
+  opacity: 1;
+  transition: all 0.5s;
+}
+.footerSocial img:hover {
+  opacity: 0.5;
+}
+
+.contact {
+  background: white;
+  width: 45%;
+}
+
+@media screen and (max-width: 1280px) {
+  .contactCtn {
+    padding: 4rem 4%;
+    gap: 2rem;
+  }
+
+  .contentsCtn {
+    width: 55%;
+    padding: 2rem;
+  }
+
+  .contents {
+    gap: 3rem;
+    margin-bottom: 5em;
+  }
+
+  .contents h3 {
+    font-size: 1.4rem;
+  }
+
+  .contents p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .contents h4 {
+    font-size: 1.5rem;
+  }
+
+  .contents span {
+    font-size: 1.3rem;
+  }
+
+  .contents span a {
+    font-size: 1.3rem;
+  }
+
+  .contentSocial {
+    gap: 0.6rem;
+  }
+
+  .contentSocial a {
+    height: 4rem;
+    width: 4rem;
+  }
+
+  .contact {
+    background: white;
+    width: 45%;
+  }
+}
+@media screen and (max-width: 840px) {
+  .contactCtn {
+    padding: 4rem 6%;
+    gap: 2rem;
+    flex-direction: column;
+  }
+
+  .contentsCtn {
+    width: 100%;
+    padding: 4rem;
+  }
+
+  .contents {
+    gap: 3rem;
+    margin-bottom: 5em;
+  }
+
+  .contents h3 {
+    font-size: 1.4rem;
+  }
+
+  .contents p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .contents h4 {
+    font-size: 1.4rem;
+  }
+
+  .contents span {
+    font-size: 1.3rem;
+  }
+
+  .contents span a {
+    font-size: 1.3rem;
+  }
+
+  .contentSocial {
+    gap: 0.6rem;
+  }
+
+  .contentSocial a {
+    height: 4rem;
+    width: 4rem;
+  }
+
+  .contact {
+    width: 100%;
+    padding: 2rem;
+    margin-top: 2rem;
+  }
+}
+@media screen and (max-width: 500px) {
+  .contactCtn {
+    padding: 1rem 3% 5rem 3%;
+    gap: 4rem;
+    flex-direction: column-reverse;
+  }
+
+  .contentsCtn {
+    padding: 1.8rem;
+  }
+
+  .contents {
+    gap: 3rem;
+    margin-bottom: 5em;
+    flex-direction: column;
+  }
+
+  .contents h3 {
+    font-size: 1.4rem;
+  }
+
+  .contents p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .contents h4 {
+    font-size: 1.4rem;
+  }
+
+  .contents span {
+    font-size: 1.3rem;
+  }
+
+  .contents span a {
+    font-size: 1.3rem;
+  }
+
+  .contentSocial {
+    gap: 0.6rem;
+  }
+
+  .contentSocial a {
+    height: 4rem;
+    width: 4rem;
+  }
+
+  .contact {
+    width: 100%;
+    padding: 0rem;
+    margin-top: 0rem;
+  }
+}
+
+/* MAP */
+.contactMap {
+  display: flex;
+  gap: 4%;
+  width: 100%;
+  padding: 7rem 4%;
+}
+.contactMap div {
+  width: 50%;
+}
+.contactMap h3 {
+  font-size: 1.7rem;
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 840px) {
+  /* MAP */
+  .contactMap {
+    display: flex;
+    gap: 4rem;
+    width: 100%;
+    padding: 3.5rem 4%;
+    flex-direction: column;
+  }
+  .contactMap div {
+    width: 100%;
+  }
+  .contactMap h3 {
+    font-size: 1.7rem;
+    margin-top: 2rem;
+  }
+}

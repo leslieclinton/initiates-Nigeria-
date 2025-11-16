@@ -1,0 +1,103 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* styles/globals.css */
+@import "~slick-carousel/slick/slick.css";
+@import "~slick-carousel/slick/slick-theme.css";
+
+:root {
+  --darkBlue1000: #0f1a27;
+  --darkBlue800: #252d38;
+  --darkBlue500: #313a45;
+  --green100: #48d388;
+  --green200: #3e9968;
+  --darkGreen100: #2e6346;
+  --grey100: #ececec;
+  --grey100: #ececec;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+a {
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Fullscreen Loader Styles */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgb(26, 22, 33); /* Semi-transparent background */
+  z-index: 9999; /* Ensures it stays on top */
+}
+
+/* Circle Loader */
+.loader {
+  display: flex;
+  gap: 15px;
+}
+
+.circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #119579; /* Primary color */
+  animation: bounce 0.6s infinite alternate;
+}
+
+.circle:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.circle:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.circle:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+@keyframes bounce {
+  to {
+    transform: translateY(-20px);
+    opacity: 0.6;
+  }
+}
+
+/* Arrow styling */
+/* .slick-prev, .slick-next {
+  font-size: 24px !important;
+  color: green !important;
+  z-index: 10 !important; 
+  opacity: 1 !important;
+} */
+
+.slick-prev:before,
+.slick-next:before {
+  color: rgb(13, 190, 137) !important;
+  font-size: 50px !important;
+  z-index: 9999999999999999999999;
+}
+
+/* Dot styling */
+.slick-dots li button:before {
+  color: #0dae60 !important; /* Change dot color */
+  font-size: 12px !important; /* Customize dot size */
+}
+
+.slick-prev {
+  left: -60px;
+}

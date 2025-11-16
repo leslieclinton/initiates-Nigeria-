@@ -1,0 +1,68 @@
+h1.heading1 strong {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+h2.heading2 strong {
+  font-size: 4rem !important;
+  margin-bottom: 0.75rem;
+}
+
+h3.heading3 strong {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h4.heading4 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h5.heading5 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+p.paragraph {
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  font-size: 1.5rem;
+}
+
+.strong {
+  font-weight: bold;
+}
+
+.emphasis {
+  font-style: italic;
+}
+
+.bulletList {
+  list-style-type: disc;
+  margin-left: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.numberedList {
+  list-style-type: decimal;
+  margin-left: 1.5rem;
+}
+
+.portableTextImage {
+  max-width: 100%;
+  margin: 2rem 0;
+}
+
+@media screen and (max-width: 600px) {
+  p.paragraph {
+    line-height: 135%;
+    margin-bottom: 1.25rem;
+    font-size: 1.3rem;
+  }
+
+  .bulletList {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+    font-size: 1.3rem;
+  }
+}

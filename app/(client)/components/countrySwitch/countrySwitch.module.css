@@ -1,0 +1,68 @@
+.countries {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 3rem;
+}
+.country {
+  display: flex;
+  align-items: center;
+  background: var(--darkBlue800);
+  padding: 7px 13px;
+  gap: 10px;
+  border-radius: 4px;
+  transition: all 0.5s;
+}
+.country:hover {
+  background: var(--darkBlue1000);
+}
+
+.countryImage {
+  height: 20px;
+  width: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.country span {
+  font-size: 1.4rem;
+  color: rgb(206, 206, 206);
+}
+
+.country img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+.country svg {
+  color: rgb(206, 206, 206);
+  height: 1.5rem;
+  width: 1.5rem;
+}
+
+@media screen and (max-width: 540px) {
+
+  .countries {
+  gap: .6rem;
+}
+  .country span {
+    font-size: 1.1rem;
+  }
+
+  .country {
+  display: flex;
+  align-items: center;
+  background: var(--darkBlue800);
+  padding: 7px;
+  gap: 5px;
+  border-radius: 4px;
+}
+
+.country svg {
+  color: rgb(206, 206, 206);
+  height: 1.2em;
+  width: 1.2rem;
+}
+
+
+}

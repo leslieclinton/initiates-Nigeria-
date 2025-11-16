@@ -1,0 +1,49 @@
+.whatsapp {
+  height: 5rem;
+  /* width: 15rem; */
+  background: var(--darkBlue500);
+  position: fixed;
+  right: 2rem;
+  bottom: 2rem;
+  border-radius: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 2rem 2rem 2rem 1.2rem;
+  transition: all 0.5s;
+  z-index: 99999999999999999999999999999;
+}
+
+.whatsapp:hover {
+  background: var(--darkBlue800);
+}
+
+.whatsapp svg {
+  height: 3rem;
+  width: 3rem;
+  fill: white;
+}
+.whatsapp p {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: white;
+}
+
+@media screen and (max-width: 600px) {
+  .whatsapp {
+    height: 4rem;
+    right: 1rem;
+    bottom: 1rem;
+    gap: 0.5rem;
+    padding: 1.2rem 1rem 1.2rem 1rem;
+  }
+
+  .whatsapp svg {
+    height: 2.5rem;
+    width: 2.5rem;
+  }
+  .whatsapp p {
+    font-size: 1.1rem;
+  }
+}

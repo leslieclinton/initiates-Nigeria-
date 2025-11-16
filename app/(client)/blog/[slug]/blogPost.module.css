@@ -1,0 +1,144 @@
+.blogPost {
+  padding: 10rem 10%;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.category {
+  display: inline-flex;
+  padding: 0.2rem 1.5rem;
+  color: black;
+  margin-bottom: 3rem;
+  border: 2px solid black;
+  border-radius: 50px;
+  font-size: 1.5rem;
+}
+
+.intro h1 {
+  font-size: 4rem;
+  width: 60%;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  line-height: 130%;
+}
+
+.intro p {
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.blogImage {
+  height: 38rem;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: black;
+  margin-bottom: 6rem;
+}
+
+.blogImage img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.blogContent {
+  padding: 0 10%;
+}
+
+@media screen and (max-width: 1024px) {
+  .blogPost {
+    padding: 10rem 10%;
+  }
+
+  .category {
+    padding: 0.2rem 1.5rem;
+    font-size: 1.3rem;
+  }
+
+  .intro h1 {
+    font-size: 3rem;
+    width: 60%;
+    margin-bottom: 2rem;
+  }
+
+  .intro p {
+    font-size: 1.4rem;
+    margin-bottom: 3rem;
+  }
+
+  .blogImage {
+    height: 30rem;
+    margin-bottom: 3rem;
+  }
+
+  .blogContent {
+    padding: 0 5%;
+  }
+}
+@media screen and (max-width: 800px) {
+  .blogPost {
+    padding: 10rem 6%;
+  }
+
+  .category {
+    padding: 0.2rem 1.5rem;
+    font-size: 1.3rem;
+  }
+
+  .intro h1 {
+    font-size: 2.5rem;
+    width: 80%;
+    margin-bottom: 2rem;
+  }
+
+  .intro p {
+    font-size: 1.4rem;
+    margin-bottom: 3rem;
+  }
+
+  .blogImage {
+    height: 30rem;
+    margin-bottom: 3rem;
+  }
+
+  .blogContent {
+    padding: 0 0%;
+  }
+}
+@media screen and (max-width: 400px) {
+  .blogPost {
+    padding: 8rem 6%;
+  }
+
+  .category {
+    padding: 0.2rem 1.5rem;
+    font-size: 1.3rem;
+  }
+
+  .intro h1 {
+    font-size: 2rem;
+    width: 100%;
+    margin-bottom: 1.5rem;
+  }
+
+  .intro p {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+  }
+
+  .blogImage {
+    height: 18rem;
+    margin-bottom: 3rem;
+  }
+
+  .blogContent {
+    padding: 0 0%;
+  }
+}
